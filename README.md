@@ -1,6 +1,10 @@
 # QA Automation Portfolio | Web, API & Mobile
 
-I'm a QA Engineer with 5+ years of experience in web, API, and mobile testing, including JavaScript-based automation, REST API validation, SQL, CI/CD, and mobile debugging. I'm targeting QA Automation Engineer, Software QA Engineer, Automation Test Engineer, and select SDET roles.
+I have more than five years of professional software QA experience, including two to three years of technical QA leadership. My work includes cross-team integration testing and release readiness, UI and API automation, mobile and regression testing, SQL reconciliation, and ETL validation.
+
+I use Cypress, Selenium, JavaScript, TypeScript, Python, pytest, and Azure DevOps professionally. My data-platform experience includes Azure Data Factory, AWS Glue, SSIS, and Google BigQuery.
+
+The repositories below are independent, AI-assisted QA demonstrations using synthetic data. Each project documents its own tools, test scope, and CI evidence.
 
 ### Start here · [E-commerce QA Portfolio](https://github.com/EugeneM321/ecommerce-qa-portfolio)
 
